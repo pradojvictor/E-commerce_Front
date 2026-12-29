@@ -1,19 +1,13 @@
 import '../style/global.css'
-const { createGlobalStyle } = require("styled-components");
-
-
-const GlobalStyles = createGlobalStyle`
-  body{
-      padding:0;
-      margin:0;
-  }
-`;
+import { CartContextProvider } from "@/components/CartContext";
+import { FavoritesContextProvider } from "@/components/FavoritesContext";
 
 export default function App({ Component, pageProps }) {
   return (
-    <>
-      <GlobalStyles />
-      <Component {...pageProps} />
-    </>
+    <CartContextProvider>
+      <FavoritesContextProvider>
+        <Component {...pageProps} />
+      </FavoritesContextProvider>
+    </CartContextProvider>
   )
 }
