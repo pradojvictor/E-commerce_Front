@@ -8,8 +8,8 @@ import { useContext } from "react";
 import { CartContext } from "./CartContext";
 
 const Bg = styled.div`
-    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
-    color: #fff;
+    background: linear-gradient(135deg, #141414 0%, #1E1E1E 50%, #2a2520 100%);
+    color: #FAF8F5;
     padding: 4rem 0;
     position: relative;
     overflow: hidden;
@@ -20,7 +20,7 @@ const Bg = styled.div`
         right: -20%;
         width: 60%;
         height: 200%;
-        background: radial-gradient(circle, rgba(85, 66, 246, 0.15) 0%, transparent 70%);
+        background: radial-gradient(circle, rgba(184, 138, 59, 0.1) 0%, transparent 70%);
         pointer-events: none;
     }
 `;
@@ -30,9 +30,10 @@ const Title = styled.h1`
     font-size: 3rem;
     letter-spacing: -1px;
     line-height: 1.1;
+    color: #FAF8F5;
 `;
 const Desc = styled.p`
-    color: rgba(255, 255, 255, 0.6);
+    color: #66615A;
     font-size: 0.9rem;
     line-height: 1.6;
     max-width: 28rem;

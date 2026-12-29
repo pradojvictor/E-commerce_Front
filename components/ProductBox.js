@@ -13,8 +13,7 @@ const ProductWrapper = styled.div`
 `;
 
 const WhiteBox = styled.div`
-  background: rgba(245, 245, 245, 0.9);
-  backdrop-filter: blur(10px);
+  background: #F0ECE3;
   height: 12rem;
   text-align: center;
   display: flex;
@@ -22,7 +21,7 @@ const WhiteBox = styled.div`
   justify-content: center;
   border-radius: 1rem;
   position: relative;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(184, 138, 59, 0.1);
   transition: box-shadow 0.3s, background 0.3s;
   overflow: hidden;
   img {
@@ -78,7 +77,7 @@ const Title = styled.div`
   font-weight: 500;
   font-size: 0.875rem;
   margin: 0;
-  color: #222;
+  color: #1E1E1E;
   text-decoration: none;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -101,12 +100,12 @@ const PriceRow = styled.div`
 const Price = styled.div`
   font-size: 1.1rem;
   font-weight: 700;
-  color: #111;
+  color: #1E1E1E;
 `;
 
 const Installment = styled.div`
   font-size: 0.7rem;
-  color: #888;
+  color: #66615A;
 `;
 
 const CartBtn = styled.button`
@@ -114,8 +113,8 @@ const CartBtn = styled.button`
   height: 2.5rem;
   border-radius: 0.75rem;
   border: none;
-  background: rgba(85, 66, 246, 0.1);
-  color: #5542f6;
+  background: rgba(184, 138, 59, 0.1);
+  color: #B88A3B;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -127,8 +126,8 @@ const CartBtn = styled.button`
     height: 1.1rem;
   }
   &:hover {
-    background: #5542f6;
-    color: #fff;
+    background: #141414;
+    color: #FAF8F5;
   }
 `;
 

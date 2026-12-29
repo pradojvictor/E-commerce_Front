@@ -6,11 +6,11 @@ const scroll = keyframes`
 `;
 
 const MarqueeWrapper = styled.div`
-  background: #fff;
+  background: #F0ECE3;
   padding: 1.75rem 0;
   overflow: hidden;
-  border-top: 1px solid rgba(0, 0, 0, 0.06);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  border-top: 1px solid rgba(184, 138, 59, 0.1);
+  border-bottom: 1px solid rgba(184, 138, 59, 0.1);
 `;
 
 const MarqueeTrack = styled.div`
@@ -30,19 +30,19 @@ const BrandItem = styled.div`
   margin: 0 0.5rem;
   font-size: 0.95rem;
   font-weight: 600;
-  color: #888;
+  color: #66615A;
   white-space: nowrap;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   user-select: none;
   transition: all 0.2s;
-  background: #f5f5f7;
+  background: #FAF8F5;
   border-radius: 2rem;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(184, 138, 59, 0.12);
   &:hover {
-    color: #333;
-    background: #eee;
-    border-color: rgba(0, 0, 0, 0.12);
+    color: #B88A3B;
+    background: #F0ECE3;
+    border-color: rgba(184, 138, 59, 0.3);
   }
 `;
 

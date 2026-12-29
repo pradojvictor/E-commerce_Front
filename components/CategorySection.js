@@ -9,7 +9,7 @@ const Section = styled.section`
 const SectionTitle = styled.h2`
   font-size: 1.75rem;
   margin: 0 0 2rem 0;
-  color: #222;
+  color: #1E1E1E;
   font-weight: 700;
 `;
 
@@ -86,12 +86,12 @@ const CardImage = styled.img`
 `;
 
 const bgColors = [
-  'linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)',
-  'linear-gradient(135deg, #0f3460 0%, #533483 100%)',
-  'linear-gradient(135deg, #2d2d2d 0%, #434343 100%)',
-  'linear-gradient(135deg, #1b1b3a 0%, #3d1a78 100%)',
-  'linear-gradient(135deg, #232526 0%, #414345 100%)',
-  'linear-gradient(135deg, #0c0c1d 0%, #1a1a3e 100%)',
+  'linear-gradient(135deg, #141414 0%, #2a2520 100%)',
+  'linear-gradient(135deg, #1E1E1E 0%, #3a3228 100%)',
+  'linear-gradient(135deg, #2a2520 0%, #141414 100%)',
+  'linear-gradient(135deg, #1E1E1E 0%, #2a2520 100%)',
+  'linear-gradient(135deg, #141414 0%, #1E1E1E 100%)',
+  'linear-gradient(135deg, #2a2520 0%, #3a3228 100%)',
 ];
 
 export default function CategorySection({ categories, productsByCategory }) {

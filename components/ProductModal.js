@@ -60,7 +60,7 @@ const CloseButton = styled.button`
 
 const ImageSection = styled.div`
   padding: 2rem;
-  background: #f8f8f8;
+  background: #F0ECE3;
 `;
 
 const MainImage = styled.div`
@@ -69,7 +69,7 @@ const MainImage = styled.div`
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #fff;
+  background: #FAF8F5;
   border-radius: 12px;
   margin-bottom: 1rem;
   img {
@@ -89,8 +89,8 @@ const Thumbnail = styled.div`
   width: 70px;
   height: 70px;
   border-radius: 8px;
-  border: 2px solid ${props => props.$active ? '#5542f6' : '#e0e0e0'};
-  background: #fff;
+  border: 2px solid ${props => props.$active ? '#B88A3B' : '#e0e0e0'};
+  background: #FAF8F5;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -102,7 +102,7 @@ const Thumbnail = styled.div`
     object-fit: contain;
   }
   &:hover {
-    border-color: #5542f6;
+    border-color: #B88A3B;
   }
 `;
 
@@ -113,24 +113,24 @@ const InfoSection = styled.div`
 const ProductTitle = styled.h1`
   font-size: 1.75rem;
   margin: 0 0 0.5rem 0;
-  color: #111;
+  color: #1E1E1E;
 `;
 
 const PriceTag = styled.div`
   font-size: 2rem;
   font-weight: bold;
-  color: #5542f6;
+  color: #B88A3B;
   margin-bottom: 0.5rem;
 `;
 
 const Installment = styled.div`
-  color: #666;
+  color: #66615A;
   font-size: 0.9rem;
   margin-bottom: 1.5rem;
 `;
 
 const Description = styled.p`
-  color: #555;
+  color: #66615A;
   font-size: 0.95rem;
   line-height: 1.6;
   margin-bottom: 1.5rem;
@@ -138,7 +138,7 @@ const Description = styled.p`
 
 const SpecsTitle = styled.h3`
   font-size: 1rem;
-  color: #333;
+  color: #1E1E1E;
   margin-bottom: 0.75rem;
   border-bottom: 1px solid #eee;
   padding-bottom: 0.5rem;
@@ -155,17 +155,17 @@ const SpecItem = styled.div`
   display: flex;
   justify-content: space-between;
   padding: 0.5rem 0.75rem;
-  background: ${props => props.$odd ? '#f9f9f9' : '#fff'};
+  background: ${props => props.$odd ? '#F0ECE3' : '#FAF8F5'};
   border-radius: 6px;
   font-size: 0.85rem;
 `;
 
 const SpecLabel = styled.span`
-  color: #888;
+  color: #66615A;
 `;
 
 const SpecValue = styled.span`
-  color: #333;
+  color: #1E1E1E;
   font-weight: 500;
 `;
 
@@ -178,8 +178,8 @@ const ButtonRow = styled.div`
 const AddToCartBtn = styled.button`
   flex: 1;
   padding: 1rem;
-  background: #5542f6;
-  color: #fff;
+  background: #141414;
+  color: #FAF8F5;
   border: none;
   border-radius: 8px;
   font-size: 1rem;
@@ -191,15 +191,15 @@ const AddToCartBtn = styled.button`
   gap: 0.5rem;
   transition: background 0.2s;
   &:hover {
-    background: #4432d6;
+    background: #9C722B;
   }
 `;
 
 const BuyNowBtn = styled.button`
   flex: 1;
   padding: 1rem;
-  background: #111;
-  color: #fff;
+  background: #B88A3B;
+  color: #FAF8F5;
   border: none;
   border-radius: 8px;
   font-size: 1rem;
@@ -207,7 +207,7 @@ const BuyNowBtn = styled.button`
   cursor: pointer;
   transition: background 0.2s;
   &:hover {
-    background: #333;
+    background: #9C722B;
   }
 `;
 
@@ -246,8 +246,8 @@ const ColorSwatch = styled.button`
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 50%;
-  border: 2.5px solid ${props => props.$selected ? '#5542f6' : 'transparent'};
-  outline: ${props => props.$selected ? '2px solid #5542f6' : 'none'};
+  border: 2.5px solid ${props => props.$selected ? '#B88A3B' : 'transparent'};
+  outline: ${props => props.$selected ? '2px solid #B88A3B' : 'none'};
   outline-offset: 2px;
   background: ${props => props.$color};
   cursor: pointer;
@@ -273,7 +273,7 @@ const ColorSwatch = styled.button`
 const DeliveryInfo = styled.div`
   margin-top: 1.5rem;
   padding: 1rem;
-  background: #f8f8f8;
+  background: #F0ECE3;
   border-radius: 8px;
   display: flex;
   flex-direction: column;
@@ -285,11 +285,11 @@ const DeliveryItem = styled.div`
   align-items: center;
   gap: 0.75rem;
   font-size: 0.85rem;
-  color: #555;
+  color: #66615A;
   svg {
     width: 1.25rem;
     height: 1.25rem;
-    color: #5542f6;
+    color: #B88A3B;
     flex-shrink: 0;
   }
 `;

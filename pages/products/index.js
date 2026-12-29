@@ -11,7 +11,7 @@ import { styled } from "styled-components";
 const Title = styled.h1`
   font-size: 1.75rem;
   margin: 2rem 0;
-  color: #222;
+  color: #1E1E1E;
 `;
 
 const ProductsGrid = styled.div`

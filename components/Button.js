@@ -34,12 +34,12 @@ export const ButtonStyle = css`
         }
     `}
     ${props => props.$primary && css`
-        background: rgba(85, 66, 246, 0.9);
-        backdrop-filter: blur(10px);
-        color: #fff;
-        border: 1.5px solid rgba(85, 66, 246, 0.6);
+        background: #141414;
+        color: #FAF8F5;
+        border: 1.5px solid rgba(184, 138, 59, 0.3);
         &:hover {
-            background: rgba(85, 66, 246, 1);
+            background: #9C722B;
+            border-color: #9C722B;
         }
     `}
     ${props => props.$size === 'lg' && css`

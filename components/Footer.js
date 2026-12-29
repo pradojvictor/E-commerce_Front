@@ -3,7 +3,7 @@ import Center from "./Center";
 import Link from "next/link";
 
 const FooterWrapper = styled.footer`
-  background: #111;
+  background: #141414;
   color: rgba(255, 255, 255, 0.7);
   padding: 3rem 0 1.5rem;
   margin-top: 3rem;
@@ -51,7 +51,7 @@ const FooterLink = styled(Link)`
   padding: 0.25rem 0;
   transition: color 0.2s;
   &:hover {
-    color: #5542f6;
+    color: #B88A3B;
   }
 `;
 

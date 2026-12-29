@@ -12,7 +12,7 @@ const FloatingBar = styled.div`
   left: 50%;
   transform: translateX(-50%);
   z-index: 900;
-  background: rgba(50, 50, 50, 0.95);
+  background: rgba(20, 20, 20, 0.92);
   backdrop-filter: blur(20px);
   border-radius: 1.25rem;
   padding: 1rem 1.25rem;
@@ -33,7 +33,7 @@ const FloatingBar = styled.div`
     max-width: none;
     width: auto;
     height: auto;
-    background: rgba(50, 50, 50, 0.7);
+    background: rgba(20, 20, 20, 0.75);
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
     gap: 0.5rem;
     overflow: hidden;
@@ -224,7 +224,7 @@ export default function DiscoverSetup({ allProducts, onProductClick }) {
       </ToggleBtn>
       {collapsed && (
         <span style={{ color: 'rgba(255,255,255,0.8)', fontSize: '0.8rem', fontWeight: 500, whiteSpace: 'nowrap' }}>
-          Descubra o setup
+          Sugestões para você
         </span>
       )}
       <ContentWrapper $collapsed={collapsed}>
@@ -250,7 +250,7 @@ export default function DiscoverSetup({ allProducts, onProductClick }) {
           <ActionButton onClick={() => {
             if (displayProducts[0]) onProductClick?.(displayProducts[0]);
           }}>
-            Descubra o setup
+            Sugestões para você
           </ActionButton>
           <ActionButton onClick={() => setSetupIndex((prev) => (prev + 1) % setups.length)}>
             Outras sugestões

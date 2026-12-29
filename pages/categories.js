@@ -25,15 +25,15 @@ const CategoriesNav = styled.div`
 const CategoryPill = styled.button`
   padding: 0.5rem 1.25rem;
   border-radius: 25px;
-  border: 1px solid ${props => props.$active ? '#5542f6' : '#ddd'};
-  background: ${props => props.$active ? '#5542f6' : '#fff'};
+  border: 1px solid ${props => props.$active ? '#B88A3B' : '#ddd'};
+  background: ${props => props.$active ? '#B88A3B' : '#fff'};
   color: ${props => props.$active ? '#fff' : '#555'};
   cursor: pointer;
   font-size: 0.9rem;
   transition: all 0.2s;
   &:hover {
-    border-color: #5542f6;
-    color: ${props => props.$active ? '#fff' : '#5542f6'};
+    border-color: #B88A3B;
+    color: ${props => props.$active ? '#fff' : '#B88A3B'};
   }
 `;
 

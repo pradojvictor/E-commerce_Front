@@ -39,7 +39,7 @@ const SidebarBox = styled(Box)`
 const SidebarTitle = styled.h3`
   font-size: 1rem;
   margin: 0 0 1rem 0;
-  color: #111;
+  color: #1E1E1E;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -85,7 +85,7 @@ const FavInfo = styled.div`
 
 const FavName = styled.div`
   font-size: 0.8rem;
-  color: #333;
+  color: #1E1E1E;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -93,7 +93,7 @@ const FavName = styled.div`
 
 const FavPrice = styled.div`
   font-size: 0.75rem;
-  color: #888;
+  color: #66615A;
   margin-top: 0.125rem;
 `;
 
@@ -103,7 +103,7 @@ const FavAddBtn = styled.button`
   border-radius: 0.375rem;
   border: none;
   background: rgba(85, 66, 246, 0.1);
-  color: #5542f6;
+  color: #B88A3B;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -112,7 +112,7 @@ const FavAddBtn = styled.button`
   transition: all 0.2s;
   svg { width: 0.875rem; height: 0.875rem; }
   &:hover {
-    background: #5542f6;
+    background: #B88A3B;
     color: #fff;
   }
 `;
@@ -151,7 +151,7 @@ const ProductImageBox = styled.div`
 
 const ProductName = styled.span`
   font-size: 0.9rem;
-  color: #222;
+  color: #1E1E1E;
 `;
 
 const QuantityLabel = styled.span`
@@ -186,7 +186,7 @@ const QtyBtn = styled.button`
   border-radius: 0.375rem;
   border: 1px solid #ddd;
   background: #fff;
-  color: #333;
+  color: #1E1E1E;
   font-size: 0.9rem;
   cursor: pointer;
   display: inline-flex;
@@ -194,8 +194,8 @@ const QtyBtn = styled.button`
   justify-content: center;
   transition: all 0.15s;
   &:hover {
-    border-color: #5542f6;
-    color: #5542f6;
+    border-color: #B88A3B;
+    color: #B88A3B;
   }
 `;
 
@@ -204,20 +204,20 @@ const TotalRow = styled.div`
   justify-content: space-between;
   align-items: center;
   padding: 1.25rem 0 0.5rem;
-  border-top: 2px solid #111;
+  border-top: 2px solid #1E1E1E;
   margin-top: 0.5rem;
 `;
 
 const TotalLabel = styled.span`
   font-size: 1rem;
   font-weight: 600;
-  color: #111;
+  color: #1E1E1E;
 `;
 
 const TotalValue = styled.span`
   font-size: 1.5rem;
   font-weight: 700;
-  color: #111;
+  color: #1E1E1E;
 `;
 
 const EmptyCart = styled.div`
@@ -230,7 +230,7 @@ const EmptyCart = styled.div`
     margin-bottom: 1rem;
     color: #ddd;
   }
-  h3 { color: #666; margin: 0 0 0.5rem; }
+  h3 { color: #66615A; margin: 0 0 0.5rem; }
   p { font-size: 0.9rem; }
 `;
 
@@ -243,7 +243,7 @@ const ActionRow = styled.div`
 const CheckoutBtn = styled.button`
   flex: 1;
   padding: 0.875rem;
-  background: #5542f6;
+  background: #B88A3B;
   color: #fff;
   border: none;
   border-radius: 0.625rem;
@@ -257,7 +257,7 @@ const CheckoutBtn = styled.button`
 const ClearBtn = styled.button`
   padding: 0.875rem 1.25rem;
   background: #fff;
-  color: #666;
+  color: #66615A;
   border: 1px solid #ddd;
   border-radius: 0.625rem;
   font-size: 0.85rem;

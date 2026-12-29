@@ -12,11 +12,11 @@ const Card = styled.div`
 const Title = styled.h4`
   font-size: 0.9rem;
   margin: 0 0 0.75rem;
-  color: #111;
+  color: #1E1E1E;
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  svg { width: 1rem; height: 1rem; color: #5542f6; }
+  svg { width: 1rem; height: 1rem; color: #B88A3B; }
 `;
 
 const Row = styled.div`
@@ -32,13 +32,13 @@ const Input = styled.input`
   font-size: 0.85rem;
   outline: none;
   transition: border-color 0.2s;
-  &:focus { border-color: #5542f6; }
+  &:focus { border-color: #B88A3B; }
   &::placeholder { color: #bbb; }
 `;
 
 const CalcBtn = styled.button`
   padding: 0.5rem 1rem;
-  background: #5542f6;
+  background: #B88A3B;
   color: #fff;
   border: none;
   border-radius: 0.5rem;
@@ -75,12 +75,12 @@ const OptionInfo = styled.div``;
 const OptionName = styled.div`
   font-size: 0.8rem;
   font-weight: 600;
-  color: #333;
+  color: #1E1E1E;
 `;
 
 const OptionDays = styled.div`
   font-size: 0.7rem;
-  color: #888;
+  color: #66615A;
   margin-top: 0.125rem;
 `;
 

@@ -11,11 +11,11 @@ import axios from "axios";
 const Title = styled.h1`
   font-size: 1.75rem;
   margin: 2rem 0 0.5rem 0;
-  color: #111;
+  color: #1E1E1E;
 `;
 
 const Subtitle = styled.p`
-  color: #888;
+  color: #66615A;
   margin: 0 0 2rem 0;
 `;
 
@@ -40,7 +40,7 @@ const EmptyState = styled.div`
     color: #ddd;
   }
   h3 {
-    color: #666;
+    color: #66615A;
     margin: 0 0 0.5rem 0;
   }
   p {

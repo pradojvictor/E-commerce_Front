@@ -30,11 +30,11 @@ const Card = styled.div`
 const CardTitle = styled.h2`
   font-size: 1.5rem;
   margin: 0 0 0.5rem 0;
-  color: #111;
+  color: #1E1E1E;
 `;
 
 const CardSubtitle = styled.p`
-  color: #888;
+  color: #66615A;
   font-size: 0.9rem;
   margin: 0 0 1.5rem 0;
 `;
@@ -46,7 +46,7 @@ const FormGroup = styled.div`
 const Label = styled.label`
   display: block;
   font-size: 0.85rem;
-  color: #555;
+  color: #66615A;
   margin-bottom: 0.375rem;
   font-weight: 500;
 `;
@@ -61,14 +61,14 @@ const Input = styled.input`
   box-sizing: border-box;
   transition: border-color 0.2s;
   &:focus {
-    border-color: #5542f6;
+    border-color: #B88A3B;
   }
 `;
 
 const SubmitButton = styled.button`
   width: 100%;
   padding: 0.875rem;
-  background: #5542f6;
+  background: #B88A3B;
   color: #fff;
   border: none;
   border-radius: 8px;
@@ -86,7 +86,7 @@ const GoogleButton = styled.button`
   width: 100%;
   padding: 0.875rem;
   background: #fff;
-  color: #333;
+  color: #1E1E1E;
   border: 1px solid #ddd;
   border-radius: 8px;
   font-size: 0.95rem;
@@ -120,7 +120,7 @@ const Divider = styled.div`
 `;
 
 const SwitchLink = styled.span`
-  color: #5542f6;
+  color: #B88A3B;
   cursor: pointer;
   font-weight: 500;
   &:hover {
@@ -134,7 +134,7 @@ const Title = styled.h1`
 `;
 
 const WelcomeCard = styled.div`
-  background: linear-gradient(135deg, #5542f6 0%, #7c3aed 100%);
+  background: linear-gradient(135deg, #B88A3B 0%, #9C722B 100%);
   border-radius: 12px;
   padding: 2.5rem;
   color: #fff;
@@ -187,7 +187,7 @@ const Avatar = styled.div`
   width: 5rem;
   height: 5rem;
   border-radius: 50%;
-  background: linear-gradient(135deg, #5542f6, #7c3aed);
+  background: linear-gradient(135deg, #B88A3B, #9C722B);
   color: #fff;
   font-size: 2rem;
   font-weight: 700;
@@ -199,11 +199,11 @@ const Avatar = styled.div`
 
 const UserName = styled.h2`
   margin: 0 0 0.25rem;
-  color: #111;
+  color: #1E1E1E;
 `;
 
 const UserEmail = styled.p`
-  color: #888;
+  color: #66615A;
   font-size: 0.9rem;
   margin: 0 0 2rem;
 `;
@@ -211,7 +211,7 @@ const UserEmail = styled.p`
 const LogoutBtn = styled.button`
   padding: 0.75rem 2rem;
   background: #fff;
-  color: #666;
+  color: #66615A;
   border: 1px solid #ddd;
   border-radius: 8px;
   font-size: 0.9rem;
@@ -230,7 +230,7 @@ const DemoHint = styled.div`
   padding: 0.75rem 1rem;
   margin-bottom: 1rem;
   font-size: 0.8rem;
-  color: #5542f6;
+  color: #B88A3B;
   text-align: center;
 `;
 
