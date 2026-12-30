@@ -1,0 +1,50 @@
+.btn {
+  border: 0;
+  padding: 0.5rem 1.25rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+.btn svg {
+  height: 1rem;
+  margin-right: 0.375rem;
+}
+.white {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  color: #111;
+}
+.white:hover {
+  background: #fff;
+}
+.whiteOutline {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+}
+.whiteOutline:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+.primary {
+  background: #141414;
+  color: #FAF8F5;
+  border: 1.5px solid rgba(184, 138, 59, 0.3);
+}
+.primary:hover {
+  background: #9C722B;
+  border-color: #9C722B;
+}
+.lg {
+  font-size: 1rem;
+  padding: 0.75rem 1.75rem;
+}
+.lg svg {
+  height: 1.25rem;
+}

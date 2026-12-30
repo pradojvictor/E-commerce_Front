@@ -1,0 +1,99 @@
+.footerWrapper {
+  background: #141414;
+  color: #FAF8F5;
+  padding: 3.5rem 0 0;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(184, 138, 59, 0.15);
+}
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+@media (max-width: 768px) {
+  .footerGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.footerCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.footerLogo {
+  color: #B88A3B;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.footerText {
+  color: #66615A;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.footerTitle {
+  color: #FAF8F5;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+.footerLink {
+  color: #66615A;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s;
+  display: block;
+}
+.footerLink:hover {
+  color: #B88A3B;
+}
+.socialRow {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+.socialIcon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #66615A;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+.socialIcon:hover {
+  background: rgba(184, 138, 59, 0.15);
+  color: #B88A3B;
+}
+.bottomBar {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1.25rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #66615A;
+}
+@media (max-width: 768px) {
+  .bottomBar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+.paymentIcons {
+  display: flex;
+  gap: 0.5rem;
+}
+.paymentBadge {
+  background: rgba(255, 255, 255, 0.06);
+  color: #66615A;
+  padding: 0.3rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}

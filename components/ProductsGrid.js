@@ -1,20 +1,13 @@
-import { styled } from "styled-components";
 import ProductBox from "./ProductBox";
-
-const StyledProductsGrid = styled.div`
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  gap: 1.25rem;
-  padding-top: 1.25rem;
-`;
+import styles from "./ProductsGrid.module.css";
 
 export default function ProductsGrid({ products }) {
   return (
-    <StyledProductsGrid>
+    <div className={styles.grid}>
       {products?.length > 0 &&
         products.map((product) => (
           <ProductBox key={product._id} {...product} />
         ))}
-    </StyledProductsGrid>
+    </div>
   );
 }

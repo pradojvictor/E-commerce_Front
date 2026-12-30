@@ -1,62 +1,15 @@
-import { css, styled } from "styled-components"
+import styles from "./Button.module.css";
 
-export const ButtonStyle = css`
-    border: 0;
-    padding: 0.5rem 1.25rem;
-    border-radius: 2rem;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    text-decoration: none;
-    font-weight: 500;
-    font-size: 0.875rem;
-    transition: all 0.2s;
-    svg{
-        height: 1rem;
-        margin-right: 0.375rem;
-    }
-    ${props => props.$white && !props.$outline && css`
-        background: rgba(255, 255, 255, 0.9);
-        backdrop-filter: blur(10px);
-        color: #111;
-        &:hover {
-            background: #fff;
-        }
-    `}
-    ${props => props.$white && props.$outline && css`
-        background: rgba(255, 255, 255, 0.1);
-        backdrop-filter: blur(10px);
-        color: #fff;
-        border: 1.5px solid rgba(255, 255, 255, 0.3);
-        &:hover {
-            background: rgba(255, 255, 255, 0.2);
-            border-color: rgba(255, 255, 255, 0.5);
-        }
-    `}
-    ${props => props.$primary && css`
-        background: #141414;
-        color: #FAF8F5;
-        border: 1.5px solid rgba(184, 138, 59, 0.3);
-        &:hover {
-            background: #9C722B;
-            border-color: #9C722B;
-        }
-    `}
-    ${props => props.$size === 'lg' && css`
-        font-size: 1rem;
-        padding: 0.75rem 1.75rem;
-        svg{
-            height: 1.25rem;
-        }
-    `}
-`;
-
-const StyledButton = styled.button`
-    ${ButtonStyle}
-`;
-
-export default function Button({ children, ...rest }) {
-    return (
-        <StyledButton {...rest}>{children}</StyledButton>
-    )
+export default function Button({ children, white, outline, primary, size, className, ...rest }) {
+  const classes = [styles.btn];
+  if (white && outline) classes.push(styles.whiteOutline);
+  else if (white) classes.push(styles.white);
+  if (primary) classes.push(styles.primary);
+  if (size === "lg") classes.push(styles.lg);
+  if (className) classes.push(className);
+  return (
+    <button className={classes.join(" ")} {...rest}>
+      {children}
+    </button>
+  );
 }

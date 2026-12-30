@@ -1,0 +1,40 @@
+.section {
+  padding: 3.5rem 0;
+  background: #FAF8F5;
+}
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.sectionTitle {
+  font-size: 1.75rem;
+  margin: 0;
+  color: #1E1E1E;
+  font-weight: 700;
+}
+.viewAll {
+  color: #B88A3B;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: 2rem;
+  background: rgba(184, 138, 59, 0.08);
+  transition: all 0.2s;
+}
+.viewAll:hover {
+  background: rgba(184, 138, 59, 0.15);
+  color: #9C722B;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

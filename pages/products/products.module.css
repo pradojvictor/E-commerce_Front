@@ -1,0 +1,14 @@
+.title {
+  font-size: 1.75rem;
+  margin: 2rem 0;
+  color: #1E1E1E;
+}
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+@media (max-width: 768px) {
+  .productsGrid { grid-template-columns: repeat(2, 1fr); }
+}

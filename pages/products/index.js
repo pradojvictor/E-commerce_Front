@@ -6,23 +6,7 @@ import ProductBox from "@/components/ProductBox";
 import ProductModal from "@/components/ProductModal";
 import { mongooseConnect } from "@/lib/mongoose";
 import { Product } from "@/models/Products";
-import { styled } from "styled-components";
-
-const Title = styled.h1`
-  font-size: 1.75rem;
-  margin: 2rem 0;
-  color: #1E1E1E;
-`;
-
-const ProductsGrid = styled.div`
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
-  padding-bottom: 3rem;
-  @media (max-width: 768px) {
-    grid-template-columns: repeat(2, 1fr);
-  }
-`;
+import styles from "./products.module.css";
 
 export default function ProductsPage({ products }) {
   const [modalProduct, setModalProduct] = useState(null);
@@ -31,12 +15,12 @@ export default function ProductsPage({ products }) {
     <>
       <Header />
       <Center>
-        <Title>Todos os Produtos</Title>
-        <ProductsGrid>
+        <h1 className={styles.title}>Todos os Produtos</h1>
+        <div className={styles.productsGrid}>
           {products?.map(product => (
             <ProductBox key={product._id} {...product} onProductClick={setModalProduct} />
           ))}
-        </ProductsGrid>
+        </div>
       </Center>
       <Footer />
       {modalProduct && (

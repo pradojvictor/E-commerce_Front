@@ -1,0 +1,36 @@
+.title {
+  font-size: 1.75rem;
+  margin: 2rem 0 0.5rem 0;
+  color: #1E1E1E;
+}
+.subtitle {
+  color: #66615A;
+  margin: 0 0 2rem 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding-bottom: 3rem;
+}
+@media (max-width: 768px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+.emptyState {
+  text-align: center;
+  padding: 4rem 0;
+  color: #aaa;
+}
+.emptyState svg {
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 1rem;
+  color: #ddd;
+}
+.emptyState h3 {
+  color: #66615A;
+  margin: 0 0 0.5rem 0;
+}
+.emptyState p {
+  font-size: 0.9rem;
+}

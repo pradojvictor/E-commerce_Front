@@ -7,52 +7,8 @@ import ProductModal from "@/components/ProductModal";
 import { mongooseConnect } from "@/lib/mongoose";
 import { Product } from "@/models/Products";
 import { Category } from "@/models/Category";
-import { styled } from "styled-components";
 import { useRouter } from "next/router";
-
-const Title = styled.h1`
-  font-size: 1.75rem;
-  margin: 2rem 0;
-`;
-
-const CategoriesNav = styled.div`
-  display: flex;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-  margin-bottom: 2rem;
-`;
-
-const CategoryPill = styled.button`
-  padding: 0.5rem 1.25rem;
-  border-radius: 25px;
-  border: 1px solid ${props => props.$active ? '#B88A3B' : '#ddd'};
-  background: ${props => props.$active ? '#B88A3B' : '#fff'};
-  color: ${props => props.$active ? '#fff' : '#555'};
-  cursor: pointer;
-  font-size: 0.9rem;
-  transition: all 0.2s;
-  &:hover {
-    border-color: #B88A3B;
-    color: ${props => props.$active ? '#fff' : '#B88A3B'};
-  }
-`;
-
-const ProductsGrid = styled.div`
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
-  padding-bottom: 3rem;
-  @media (max-width: 768px) {
-    grid-template-columns: repeat(2, 1fr);
-  }
-`;
-
-const EmptyState = styled.div`
-  text-align: center;
-  padding: 3rem;
-  color: #aaa;
-  font-size: 1.1rem;
-`;
+import styles from "./categories.module.css";
 
 export default function CategoriesPage({ categories, productsByCategory }) {
   const router = useRouter();
@@ -63,38 +19,34 @@ export default function CategoriesPage({ categories, productsByCategory }) {
     ? productsByCategory[activeCategory] || []
     : Object.values(productsByCategory).flat();
 
-  const activeName = activeCategory
-    ? categories.find(c => c._id === activeCategory)?.name
-    : "Todas";
-
   return (
     <>
       <Header />
       <Center>
-        <Title>Categorias</Title>
-        <CategoriesNav>
-          <CategoryPill $active={!activeCategory} onClick={() => setActiveCategory(null)}>
+        <h1 className={styles.title}>Categorias</h1>
+        <div className={styles.categoriesNav}>
+          <button className={`${styles.pill} ${!activeCategory ? styles.pillActive : ''}`} onClick={() => setActiveCategory(null)}>
             Todas
-          </CategoryPill>
+          </button>
           {categories.map(cat => (
-            <CategoryPill
+            <button
               key={cat._id}
-              $active={activeCategory === cat._id}
+              className={`${styles.pill} ${activeCategory === cat._id ? styles.pillActive : ''}`}
               onClick={() => setActiveCategory(cat._id)}
             >
               {cat.name}
-            </CategoryPill>
+            </button>
           ))}
-        </CategoriesNav>
+        </div>
 
         {displayProducts.length > 0 ? (
-          <ProductsGrid>
+          <div className={styles.productsGrid}>
             {displayProducts.map(product => (
               <ProductBox key={product._id} {...product} onProductClick={setModalProduct} />
             ))}
-          </ProductsGrid>
+          </div>
         ) : (
-          <EmptyState>Nenhum produto nesta categoria.</EmptyState>
+          <div className={styles.emptyState}>Nenhum produto nesta categoria.</div>
         )}
       </Center>
       <Footer />

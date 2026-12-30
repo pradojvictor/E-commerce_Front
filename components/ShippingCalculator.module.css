@@ -1,0 +1,97 @@
+.card {
+  background: #FAF8F5;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  margin-top: 1rem;
+  border: 1px solid rgba(184, 138, 59, 0.1);
+}
+.title {
+  font-size: 0.9rem;
+  margin: 0 0 0.75rem;
+  color: #1E1E1E;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.title svg {
+  width: 1rem;
+  height: 1rem;
+  color: #B88A3B;
+}
+.row {
+  display: flex;
+  gap: 0.5rem;
+}
+.input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.input:focus {
+  border-color: #B88A3B;
+}
+.input::placeholder {
+  color: #bbb;
+}
+.calcBtn {
+  padding: 0.5rem 1rem;
+  background: #B88A3B;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.calcBtn:hover {
+  background: #9C722B;
+}
+.results {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.5rem;
+  background: #F0ECE3;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.option:hover {
+  background: rgba(184, 138, 59, 0.08);
+}
+.optionSelected {
+  background: rgba(184, 138, 59, 0.08);
+  border-color: rgba(184, 138, 59, 0.3);
+}
+.optionName {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1E1E1E;
+}
+.optionDays {
+  font-size: 0.7rem;
+  color: #66615A;
+  margin-top: 0.125rem;
+}
+.optionPrice {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1E1E1E;
+}
+.optionPriceFree {
+  color: #22c55e;
+}

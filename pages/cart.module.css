@@ -1,0 +1,240 @@
+.pageLayout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding-bottom: 3rem;
+}
+@media (max-width: 768px) {
+  .pageLayout { grid-template-columns: 1fr; }
+}
+.box {
+  background-color: #FAF8F5;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border: 1px solid rgba(184, 138, 59, 0.1);
+}
+.sidebarBox {
+  composes: box;
+  position: sticky;
+  top: 5rem;
+}
+.sidebarTitle {
+  font-size: 1rem;
+  margin: 0 0 1rem 0;
+  color: #1E1E1E;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.sidebarTitle svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  color: #ff4b6e;
+}
+.favItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0;
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+.favItem:first-of-type {
+  border-top: none;
+}
+.favImg {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.5rem;
+  background: #F0ECE3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.favImg img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.favName {
+  font-size: 0.8rem;
+  color: #1E1E1E;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.favPrice {
+  font-size: 0.75rem;
+  color: #66615A;
+  margin-top: 0.125rem;
+}
+.favAddBtn {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.375rem;
+  border: none;
+  background: rgba(184, 138, 59, 0.1);
+  color: #B88A3B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+.favAddBtn svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+.favAddBtn:hover {
+  background: #B88A3B;
+  color: #fff;
+}
+.emptySidebar {
+  text-align: center;
+  padding: 1rem 0;
+  color: #bbb;
+  font-size: 0.85rem;
+}
+.productInfoCell {
+  padding: 0.75rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.productImageBox {
+  width: 4rem;
+  height: 4rem;
+  padding: 0.25rem;
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 0.625rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F0ECE3;
+  flex-shrink: 0;
+}
+.productImageBox img {
+  max-width: 3.25rem;
+  max-height: 3.25rem;
+  object-fit: contain;
+}
+.productName {
+  font-size: 0.9rem;
+  color: #1E1E1E;
+}
+.quantityLabel {
+  padding: 0 0.75rem;
+  display: inline-block;
+  min-width: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th {
+  text-align: left;
+  text-transform: uppercase;
+  color: #aaa;
+  font-weight: 600;
+  font-size: 0.7rem;
+  padding-bottom: 0.75rem;
+}
+.table td {
+  border-top: 1px solid rgba(0,0,0,0.06);
+  padding: 0.5rem 0;
+  vertical-align: middle;
+}
+.qtyBtn {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.375rem;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #1E1E1E;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+}
+.qtyBtn:hover {
+  border-color: #B88A3B;
+  color: #B88A3B;
+}
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 0 0.5rem;
+  border-top: 2px solid #1E1E1E;
+  margin-top: 0.5rem;
+}
+.totalLabel {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1E1E1E;
+}
+.totalValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1E1E1E;
+}
+.emptyCart {
+  text-align: center;
+  padding: 4rem 0;
+  color: #aaa;
+}
+.emptyCart svg {
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 1rem;
+  color: #ddd;
+}
+.emptyCart h3 {
+  color: #66615A;
+  margin: 0 0 0.5rem;
+}
+.emptyCart p {
+  font-size: 0.9rem;
+}
+.actionRow {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.checkoutBtn {
+  flex: 1;
+  padding: 0.875rem;
+  background: #B88A3B;
+  color: #fff;
+  border: none;
+  border-radius: 0.625rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.checkoutBtn:hover {
+  background: #9C722B;
+}
+.clearBtn {
+  padding: 0.875rem 1.25rem;
+  background: #fff;
+  color: #66615A;
+  border: 1px solid #ddd;
+  border-radius: 0.625rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.clearBtn:hover {
+  border-color: #ff4b6e;
+  color: #ff4b6e;
+}
