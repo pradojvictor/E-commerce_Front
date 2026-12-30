@@ -5,8 +5,9 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3001,
+    strictPort: true,
     proxy: {
-      '/api': 'http://localhost:3002'
+      '/api': 'http://localhost:3003'
     }
   },
   resolve: {

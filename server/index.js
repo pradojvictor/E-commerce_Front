@@ -79,7 +79,7 @@ app.get('/api/categories-page', async (req, res) => {
   res.json({ categories, productsByCategory });
 });
 
-const PORT = process.env.API_PORT || 3002;
+const PORT = process.env.API_PORT || 3003;
 app.listen(PORT, () => {
   console.log(`API server running on http://localhost:${PORT}`);
 });
