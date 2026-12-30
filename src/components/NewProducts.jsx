@@ -1,6 +1,6 @@
 import Center from "./Center";
 import ProductBox from "./ProductBox";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import styles from "./NewProducts.module.css";
 
 export default function NewProducts({ products, onProductClick }) {
@@ -9,7 +9,7 @@ export default function NewProducts({ products, onProductClick }) {
       <Center>
         <div className={styles.sectionHeader}>
           <h2 className={styles.sectionTitle}>Novidades</h2>
-          <Link href="/products" className={styles.viewAll}>Ver todos &rarr;</Link>
+          <Link to="/products" className={styles.viewAll}>Ver todos &rarr;</Link>
         </div>
         <div className={styles.grid}>
           {products?.map(product => (

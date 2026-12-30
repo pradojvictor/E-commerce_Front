@@ -1,10 +1,10 @@
-import Header from "@/components/Header";
-import Center from "@/components/Center";
-import Footer from "@/components/Footer";
+import Header from "../components/Header";
+import Center from "../components/Center";
+import Footer from "../components/Footer";
 import { useState } from "react";
 import styles from "./account.module.css";
 
-export default function AccountPage() {
+export default function Account() {
   const [isLogin, setIsLogin] = useState(true);
   const [loggedIn, setLoggedIn] = useState(false);
 

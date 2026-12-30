@@ -1,14 +1,13 @@
-import Header from "@/components/Header";
-import Center from "@/components/Center";
-import Footer from "@/components/Footer";
+import Header from "../components/Header";
+import Center from "../components/Center";
+import Footer from "../components/Footer";
 import { useContext, useEffect, useState } from "react";
-import { CartContext } from "@/components/CartContext";
-import { FavoritesContext } from "@/components/FavoritesContext";
-import axios from "axios";
-import ShippingCalculator from "@/components/ShippingCalculator";
+import { CartContext } from "../contexts/CartContext";
+import { FavoritesContext } from "../contexts/FavoritesContext";
+import ShippingCalculator from "../components/ShippingCalculator";
 import styles from "./cart.module.css";
 
-export default function CartPage() {
+export default function Cart() {
   const { cartProducts, addProduct, removeProduct, clearCart } = useContext(CartContext);
   const { favorites } = useContext(FavoritesContext);
   const [products, setProducts] = useState([]);
@@ -17,7 +16,11 @@ export default function CartPage() {
   useEffect(() => {
     if (cartProducts.length > 0) {
       const uniqueIds = [...new Set(cartProducts)];
-      axios.post("/api/cart", { ids: uniqueIds }).then((r) => setProducts(r.data));
+      fetch("/api/cart", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ids: uniqueIds }),
+      }).then(r => r.json()).then(setProducts);
     } else {
       setProducts([]);
     }
@@ -25,7 +28,11 @@ export default function CartPage() {
 
   useEffect(() => {
     if (favorites.length > 0) {
-      axios.post("/api/cart", { ids: favorites }).then((r) => setFavProducts(r.data));
+      fetch("/api/cart", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ids: favorites }),
+      }).then(r => r.json()).then(setFavProducts);
     } else {
       setFavProducts([]);
     }

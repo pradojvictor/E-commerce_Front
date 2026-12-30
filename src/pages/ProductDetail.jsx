@@ -1,15 +1,27 @@
-import Header from "@/components/Header";
-import Center from "@/components/Center";
-import Footer from "@/components/Footer";
-import { mongooseConnect } from "@/lib/mongoose";
-import { Product } from "@/models/Products";
-import Button from "@/components/Button";
-import { useContext } from "react";
-import { CartContext } from "@/components/CartContext";
-import styles from "./productDetail.module.css";
+import { useState, useEffect, useContext } from "react";
+import { useParams } from "react-router-dom";
+import Header from "../components/Header";
+import Center from "../components/Center";
+import Footer from "../components/Footer";
+import Button from "../components/Button";
+import { CartContext } from "../contexts/CartContext";
+import styles from "./products/productDetail.module.css";
 
-export default function ProductPage({ product }) {
+export default function ProductDetail() {
+  const { id } = useParams();
   const { addProduct } = useContext(CartContext);
+  const [product, setProduct] = useState(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    fetch(`/api/products/${id}`).then(r => r.json()).then(p => {
+      setProduct(p);
+      setLoading(false);
+    });
+  }, [id]);
+
+  if (loading) return <div style={{ background: '#FAF8F5', minHeight: '100vh' }}><Header /></div>;
+
   if (!product) {
     return (
       <>
@@ -52,13 +64,4 @@ export default function ProductPage({ product }) {
       <Footer />
     </>
   );
-}
-
-export async function getServerSideProps(context) {
-  await mongooseConnect();
-  const { id } = context.query;
-  const product = await Product.findById(id);
-  return {
-    props: { product: JSON.parse(JSON.stringify(product)) },
-  };
 }

@@ -1,10 +1,9 @@
-/* eslint-disable @next/next/no-img-element */
 /* eslint-disable jsx-a11y/alt-text */
 import Center from "./Center";
 import Button from "./Button";
 import ButtonLink from "./ButtonLink";
 import { useContext } from "react";
-import { CartContext } from "./CartContext";
+import { CartContext } from "../contexts/CartContext";
 import styles from "./Featured.module.css";
 
 export default function Featured({ product }) {

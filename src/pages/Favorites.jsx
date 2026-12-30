@@ -1,21 +1,24 @@
-import Header from "@/components/Header";
-import Center from "@/components/Center";
-import Footer from "@/components/Footer";
-import ProductBox from "@/components/ProductBox";
-import ProductModal from "@/components/ProductModal";
+import Header from "../components/Header";
+import Center from "../components/Center";
+import Footer from "../components/Footer";
+import ProductBox from "../components/ProductBox";
+import ProductModal from "../components/ProductModal";
 import { useContext, useEffect, useState } from "react";
-import { FavoritesContext } from "@/components/FavoritesContext";
-import axios from "axios";
+import { FavoritesContext } from "../contexts/FavoritesContext";
 import styles from "./favorites.module.css";
 
-export default function FavoritesPage() {
+export default function Favorites() {
   const { favorites } = useContext(FavoritesContext);
   const [products, setProducts] = useState([]);
   const [modalProduct, setModalProduct] = useState(null);
 
   useEffect(() => {
     if (favorites.length > 0) {
-      axios.post("/api/cart", { ids: favorites }).then(res => setProducts(res.data));
+      fetch("/api/cart", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ids: favorites }),
+      }).then(res => res.json()).then(setProducts);
     } else {
       setProducts([]);
     }

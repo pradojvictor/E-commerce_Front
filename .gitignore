@@ -8,9 +8,12 @@
 # testing
 /coverage
 
-# next.js
+# next.js (legacy)
 /.next/
 /out/
+
+# vite
+/dist
 
 # production
 /build

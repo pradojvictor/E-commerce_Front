@@ -1,5 +1,5 @@
 import Center from "./Center";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import styles from "./CategorySection.module.css";
 
 const bgColors = [

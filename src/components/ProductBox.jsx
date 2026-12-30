@@ -1,6 +1,6 @@
 import { useContext } from "react";
-import { CartContext } from "./CartContext";
-import { FavoritesContext } from "./FavoritesContext";
+import { CartContext } from "../contexts/CartContext";
+import { FavoritesContext } from "../contexts/FavoritesContext";
 import styles from "./ProductBox.module.css";
 
 export default function ProductBox({ _id, title, description, price, images, properties, category, onProductClick }) {

@@ -1,5 +1,5 @@
 import Center from "./Center";
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import styles from "./Footer.module.css";
 
 export default function Footer() {
@@ -26,24 +26,24 @@ export default function Footer() {
           </div>
           <div className={styles.footerCol}>
             <div className={styles.footerTitle}>Navegação</div>
-            <Link href="/" className={styles.footerLink}>Home</Link>
-            <Link href="/products" className={styles.footerLink}>Todos os Produtos</Link>
-            <Link href="/categories" className={styles.footerLink}>Categorias</Link>
-            <Link href="/cart" className={styles.footerLink}>Carrinho</Link>
+            <Link to="/" className={styles.footerLink}>Home</Link>
+            <Link to="/products" className={styles.footerLink}>Todos os Produtos</Link>
+            <Link to="/categories" className={styles.footerLink}>Categorias</Link>
+            <Link to="/cart" className={styles.footerLink}>Carrinho</Link>
           </div>
           <div className={styles.footerCol}>
             <div className={styles.footerTitle}>Categorias</div>
-            <Link href="/categories" className={styles.footerLink}>Notebooks</Link>
-            <Link href="/categories" className={styles.footerLink}>Smartphones</Link>
-            <Link href="/categories" className={styles.footerLink}>Tablets</Link>
-            <Link href="/categories" className={styles.footerLink}>Fones de Ouvido</Link>
+            <Link to="/categories" className={styles.footerLink}>Notebooks</Link>
+            <Link to="/categories" className={styles.footerLink}>Smartphones</Link>
+            <Link to="/categories" className={styles.footerLink}>Tablets</Link>
+            <Link to="/categories" className={styles.footerLink}>Fones de Ouvido</Link>
           </div>
           <div className={styles.footerCol}>
             <div className={styles.footerTitle}>Atendimento</div>
-            <Link href="#" className={styles.footerLink}>Central de Ajuda</Link>
-            <Link href="#" className={styles.footerLink}>Trocas e Devoluções</Link>
-            <Link href="#" className={styles.footerLink}>Rastreio de Pedido</Link>
-            <Link href="#" className={styles.footerLink}>Fale Conosco</Link>
+            <Link to="#" className={styles.footerLink}>Central de Ajuda</Link>
+            <Link to="#" className={styles.footerLink}>Trocas e Devoluções</Link>
+            <Link to="#" className={styles.footerLink}>Rastreio de Pedido</Link>
+            <Link to="#" className={styles.footerLink}>Fale Conosco</Link>
           </div>
         </div>
         <div className={styles.bottomBar}>
